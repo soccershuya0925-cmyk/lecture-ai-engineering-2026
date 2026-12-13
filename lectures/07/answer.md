@@ -104,6 +104,6 @@
 
 ## 片付け
 
-- 片付けの状況：後で行う（予定の時期：2026-12-14 の宿題の提出のあと）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除：
+- 片付けの状況：済み（2026-12-13）
+- `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
+- state 用のバケットの削除：済み（delete-state-bucket.sh で削除。head-bucket は 404 Not Found）
